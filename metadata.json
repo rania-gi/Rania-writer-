@@ -1,0 +1,6 @@
+{
+  "name": "Rania writer",
+  "description": "Fast image-to-text extraction, smart summarization, and writing proofreading in Arabic and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
